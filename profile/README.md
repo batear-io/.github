@@ -8,7 +8,7 @@
 
 Batear is built on **Radical Accessibility**. We believe airspace security shouldn't be a luxury.
 
-* **Ultra-Low Cost**: By using ESP32 and I2S microphones, we reduce detection costs from thousands to **under $30 USD**.
+* **Ultra-Low Cost**: By using ESP32 and I2S microphones, we reduce detection costs from thousands to **about $15 USD** for a LoRa node, or **about $30 USD** for a wired PoE one.
 * **Plug-and-Play**: Batear is designed for easy, widespread deployment by anyone, anywhere.
 
 ---
