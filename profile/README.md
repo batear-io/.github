@@ -2,7 +2,7 @@
 
 **Batear** is a high-performance, community-driven framework designed to detect and track drone activity using affordable, off-the-shelf hardware.
 
-[**Explore the Firmware**](https://github.com/batear-io/batear) | [**Get Involved**](https://github.com/batear-io/batear/issues)
+[**Explore the Firmware**](https://github.com/batear-io/batear) | [**Share a Recording**](https://www.batear.io/upload/) | [**Dataset**](https://huggingface.co/datasets/batear-io/drone-audio) | [**Get Involved**](https://github.com/batear-io/batear/issues)
 
 ### 💡 The Batear Advantage: Acoustic Defense for Everyone
 
